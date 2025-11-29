@@ -1,0 +1,46 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+button {
+    border: none;
+    background-color: #16d61c;
+    cursor: pointer;
+    color: white;
+    text-transform: uppercase;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 8px;
+}
+
+button:hover {
+    background-color: #118d15;
+}
+
+input {
+    font-size: 14px;
+    width: 300px;
+    padding: 8px;
+}
+
+ul li {
+    margin-top: 32px;
+    font-size: 20px;
+}
+
+ul li:hover {
+    cursor: pointer;
+}
+
+.linha-riscada {
+    text-decoration: line-through;
+}
